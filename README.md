@@ -1,5 +1,7 @@
 # Field Visits
 
+[Watch the 12-second app walkthrough (MP4)](https://raw.githubusercontent.com/Voidmonk16/field-visits/main/demo.mp4)
+
 An Android app for recording shop visits with intermittent signal. The two core screens are **Visits** and **Log visit**.
 
 - **Visits** lists today’s visits newest first, with each visit’s sync status and totals for the day.
@@ -79,7 +81,7 @@ I tried each simulator mode. Pending visits synced automatically when I switched
 - Losing or wiping the phone loses unsynced visits.
 - Manual clock changes can affect which visits appear in today’s list.
 
-The core is complete. I skipped the photo and the screen recording.
+The core is complete. I skipped the optional shop-front photo.
 
 ## Time taken
 
